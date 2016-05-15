@@ -94,5 +94,5 @@ func hi(ctx *iris.Context){
 
 ```
 
-- More about configuration [here](configuration.md)
-- More about render and template engines [here](render.md)
+- More about configuration [here](configuration)
+- More about render and template engines [here](render)

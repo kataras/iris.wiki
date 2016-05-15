@@ -31,7 +31,7 @@ func secondWay() {
 }
 ```
 
-Before 3rd way, let's take a quick look at the **[config](configuration.md).Iris**:
+Before 3rd way, let's take a quick look at the **[config](configuration).Iris**:
 ```go
 // Iris configs for the station
 	// All fields can be changed before server's listen except the PathCorrection field
@@ -135,4 +135,4 @@ for example, if /home/ path is requested but no handler for this Route found,
 then the Router checks if /home handler exists, if yes, redirects the client to the correct path /home
 and VICE - VERSA if /home/ is registered but /home is requested then it redirects to /home/ (Default is true)
 
--  More about configuration [here](configuration.md)
+-  More about configuration [here](configuration)
