@@ -1,54 +1,56 @@
-* **Switch between template engines**: Select the way you like to parse your html files, switchable via one-line-configuration, [read more](render)
-* **Typescript**: Auto-compile & Watch your client side code via the [typescript plugin](plugin-typescript)
-* **Online IDE**: Edit & Compile your client side code when you are not home via the [editor plugin](plugin-editor)
-* **Iris Online Control**: Web-based interface to control the basics functionalities of your server via the [iriscontrol plugin](plugin-iriscontrol). Note that Iris control is still young
-* **Subdomains**: Easy way to express your api via custom and dynamic subdomains[*](subdomains)
-* **Named Path Parameters**: Probably you already know what that means. If not, [It's easy to learn about](named-parameters)
-* **Custom HTTP Errors**: Define your own html templates or plain messages when http errors occurs[*](custom-http-errors)
-* **Internationalization**: [i18n](middleware-internationalization-and-localization)
-* **Bindings**: Need a fast way to convert data from body or form into an object? Take a look [here](request-body-bind)
-* **Streaming**: You have only one option when streaming comes in game[*](streaming)
-* **Middlewares**: Create and/or use global or per route middlewares with the Iris' simplicity[*](middlewares)
-* **Sessions**:  Sessions provides a secure way to authenticate your clients/users [*](package-sessions)
-* **Realtime**: Realtime is fun when you use websockets[*](package-websocket)
-* **Context**: [Context](context) is used for storing route params, storing handlers, sharing variables between middlewares, render rich content, send file and much more[*](context)
-* **Plugins**: You can build your own plugins to  inject the Iris framework[*](plugins)
-* **Full API**: All http methods are supported[*](api)
-* **Party**:  Group routes when sharing the same resources or middlewares. You can organise a party with domains too! [*](party)
-* **Transport Layer Security**: Provide privacy and data integrity between your server and the client[*](tls)
-* **Multi server instances**: Besides the fact that Iris has a default main server. You can declare as many as you need[*](declaration)
-* **Zero configuration**:  No need to configure anything, unless you're forced to. Default configurations everywhere, which you can change with ease, well structured
-* **Zero allocations**: Iris generates zero garbage
+Installation
+------------
+
+ The only requirement is Go 1.6
+
+`$ go get -u github.com/kataras/iris`
+
+ >If you are connected to the Internet through China [click here](https://kataras.gitbooks.io/iris/content/install.html)
+ 
 
 
----------
+Table of Contents
+------------
 
+<a href="https://www.gitbook.com/book/kataras/iris/details"><img align="right" width="185" src="https://raw.githubusercontent.com/kataras/iris/gh-pages/assets/book/cover_1.png"></a>
 
-Hi with **Django-syntax**
-
-```html
-<!-- ./templates/hi.html -->
-<html><head> <title> Hi Iris [THE TITLE] </title> </head>
-  <body>
-    <h1> Hi {{ Name }}
-  </body>
-</html>
-
-
-```
-
-```go
-// ./main.go
-import (
-    "github.com/kataras/iris"
-)
-
-func main() {
-    iris.Config().Render.Template.Engine = iris.PongoEngine
-	iris.Get("/hi", hi)
-	iris.Listen(":8080")
-}
-
-func hi(ctx *iris.Context){
-   ctx.Render("hi.html", map[string]interface{}{"Name": "iris"})
-}
+* [Hi](https://kataras.gitbooks.io/iris/content/hi.html)
+* [Transport Layer Security](https://kataras.gitbooks.io/iris/content/tls.html)
+* [Handlers](https://kataras.gitbooks.io/iris/content/handlers.html)
+   * [Using Handlers](https://kataras.gitbooks.io/iris/content/using-handlers.html)
+   * [Using HandlerFuncs](https://kataras.gitbooks.io/iris/content/using-handlerfuncs.html)
+   * [Using native http.Handler](https://kataras.gitbooks.io/iris/content/using-native-httphandler.html)
+       * [Using native http.Handler via iris.ToHandlerFunc()](https://kataras.gitbooks.io/iris/content/using-native-httphandler-via-tohandlerfunc.html)
+* [Middlewares](https://kataras.gitbooks.io/iris/content/middlewares.html)
+* [API](https://kataras.gitbooks.io/iris/content/api.html)
+* [Declaration](https://kataras.gitbooks.io/iris/content/declaration.html)
+* [Configuration](https://kataras.gitbooks.io/iris/content/configuration.html)
+* [Party](https://kataras.gitbooks.io/iris/content/party.html)
+* [Subdomains](https://kataras.gitbooks.io/iris/content/subdomains.html)
+* [Named Parameters](https://kataras.gitbooks.io/iris/content/named-parameters.html)
+* [Static files](https://kataras.gitbooks.io/iris/content/static-files.html)
+* [Send files](https://kataras.gitbooks.io/iris/content/send-files.html)
+* [Render](https://kataras.gitbooks.io/iris/content/render.html)
+   * [REST](https://kataras.gitbooks.io/iris/content/render_rest.html)
+   * [Templates](https://kataras.gitbooks.io/iris/content/render_templates.html)
+* [Gzip](https://kataras.gitbooks.io/iris/content/gzip.html)
+* [Streaming](https://kataras.gitbooks.io/iris/content/streaming.html)
+* [Cookies](https://kataras.gitbooks.io/iris/content/cookies.html)
+* [Flash messages](https://kataras.gitbooks.io/iris/content/flashmessages.html)
+* [Body binder](https://kataras.gitbooks.io/iris/content/request-body-bind.html)
+* [Custom HTTP Errors](https://kataras.gitbooks.io/iris/content/custom-http-errors.html)
+* [Context](https://kataras.gitbooks.io/iris/content/context.html)
+* [Logger](https://kataras.gitbooks.io/iris/content/logger.html)
+* [HTTP access control](https://kataras.gitbooks.io/iris/content/middleware-cors.html)
+* [Secure](https://kataras.gitbooks.io/iris/content/middleware-secure.html)
+* [Sessions](https://kataras.gitbooks.io/iris/content/package-sessions.html)
+* [Websockets](https://kataras.gitbooks.io/iris/content/package-websocket.html)
+* [Graceful](https://kataras.gitbooks.io/iris/content/package-graceful.html)
+* [Recovery](https://kataras.gitbooks.io/iris/content/middleware-recovery.html)
+* [Plugins](https://kataras.gitbooks.io/iris/content/plugins.html)
+* [Internationalization and Localization](https://kataras.gitbooks.io/iris/content/middleware-internationalization-and-localization.html)
+* [Easy Typescript](https://kataras.gitbooks.io/iris/content/plugin-typescript.html)
+* [Browser based Editor](https://kataras.gitbooks.io/iris/content/plugin-editor.html)
+* [Routes info](https://kataras.gitbooks.io/iris/content/plugin-routesinfo.html)
+* [Control panel](https://kataras.gitbooks.io/iris/content/plugin-iriscontrol.html)
+* [Examples](https://github.com/iris-contrib/examples)
