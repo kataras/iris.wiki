@@ -12,7 +12,7 @@ Installation
 Table of Contents
 ------------
 
-<a href="https://www.gitbook.com/book/kataras/iris/details"><img align="right" width="185" src="https://raw.githubusercontent.com/kataras/iris/gh-pages/assets/book/cover_1.png"></a>
+<a href="https://www.gitbook.com/book/kataras/iris/details"><img align="right" width="185" src="http://iris-go.com/assets/book/cover_1.png"></a>
 
 * [Hi](https://kataras.gitbooks.io/iris/content/hi.html)
 * [Transport Layer Security](https://kataras.gitbooks.io/iris/content/tls.html)
