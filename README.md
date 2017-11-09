@@ -152,6 +152,7 @@ Table of Contents
 * [Single Page Applications](https://github.com/kataras/iris/tree/master/_examples/file-server/single-page-application)
     * [Single Page Application](https://github.com/kataras/iris/blob/master/_examples/file-server/single-page-application/basic/main.go)
     * [Embedded Single Page Application](https://github.com/kataras/iris/blob/master/_examples/file-server/single-page-application/embedded-single-page-application/main.go)
+    * [Embedded Single Page Application with other routes](https://github.com/kataras/iris/blob/master/_examples/file-server/single-page-application/embedded-single-page-application-with-other-routes/main.go)
 * [How to Read from *http.Request`](https://github.com/kataras/iris/tree/master/_examples/#how-to-read-from-contextrequest-httprequest)
     * [Bind JSON](https://github.com/kataras/iris/blob/master/_examples/http_request/read-json/main.go)
     * [Bind Form](https://github.com/kataras/iris/blob/master/_examples/http_request/read-form/main.go)
