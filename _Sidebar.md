@@ -3,6 +3,7 @@
 * [[Support]]
 * [[Installing Iris|Installation]]
 * [[Getting Started]]
+* [[Host]]
 * [[Routing]]
     * [[Path Parameter Types|Routing-path-parameter-types]]
     * [[Reverse Lookups|Routing-reverse-lookups]]
@@ -10,3 +11,4 @@
     * [[Custom error handlers|Routing-error-handlers]]
     * [[Wrap the Router|Routing-wrap-the-router]]
     * [[Dependency Injection|Routing-dependency-injection]]
+* [[Cookies]]

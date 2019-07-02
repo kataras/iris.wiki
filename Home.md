@@ -8,6 +8,7 @@ This wiki is the main source of documentation for **developers** working with (o
 * [[Support]]
 * [[Installing Iris|Installation]]
 * [[Getting Started]]
+* [[Host]]
 * [[Routing]]
     * [[Path Parameter Types|Routing-path-parameter-types]]
     * [[Reverse Lookups|Routing-reverse-lookups]]
@@ -15,6 +16,7 @@ This wiki is the main source of documentation for **developers** working with (o
     * [[Handle HTTP errors|Routing-error-handlers]]
     * [[Wrap the Router|Routing-wrap-the-router]]
     * [[Dependency Injection|Routing-dependency-injection]]
+* [[Cookies]]
 
 ## Runnable Examples
 
