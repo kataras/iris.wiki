@@ -116,9 +116,16 @@ app.SetExecutionRules(iris.ExecutionRules{
 })
 ```
 
----------------------
+## Convert `http.Handler/HandlerFunc`
 
-Any third-party middleware that written for `net/http` is automatic compatible with Iris using the `iris.FromStd(aThirdPartyMiddleware)`. Remember, `ctx.ResponseWriter()` and `ctx.Request()` returns the same `net/http` input arguments for an `http.Handler`. See [here](https://github.com/kataras/iris/tree/master/_examples/convert-handlers) for an example.
+Any third-party middleware that written for `net/http` is automatic compatible with Iris using the `iris.FromStd(aThirdPartyMiddleware)`. Remember, `ctx.ResponseWriter()` and `ctx.Request()` returns the same `net/http` input arguments for an `http.Handler`.
+
+- [From func(w http.ResponseWriter, r *http.Request, next http.HandlerFunc)](convert-handlers/negroni-like/main.go)
+- [From http.Handler or http.HandlerFunc](convert-handlers/nethttp/main.go)
+- [From func(http.HandlerFunc) http.HandlerFunc](convert-handlers/real-usecase-raven/writing-middleware/main.go)
+
+
+---------------------
 
 Here is a list of some handlers made specifically for Iris:
 
