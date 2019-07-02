@@ -9,7 +9,7 @@ There are times that you may need to override or decide whether the Router will 
 // for the WrapRouter. It's a "low-level" signature which is compatible
 // with the net/http.
 // It's being used to run or no run the router based on a custom logic.
-type WrapperFunc func(w http.ResponseWriter, r *http.Request, firstNextIsTheRouter http.HandlerFunc)
+type WrapperFunc func(w http.ResponseWriter, r *http.Request, router http.HandlerFunc)
 
 // WrapRouter adds a wrapper on the top of the main router.
 // Usually it's useful for third-party middleware
@@ -98,7 +98,8 @@ func main() {
     app.Run(iris.Addr(":8080"))
 
     // Note: In this example we just saw one use case,
-    // you may want to .WrapRouter or .Downgrade in order to bypass the iris' default router, i.e:
+    // you may want to .WrapRouter or .Downgrade in order to
+    // bypass the Iris' default router, i.e:
     // you can use that method to setup custom proxies too.
 }
 ```

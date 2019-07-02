@@ -7,7 +7,7 @@ Unbeatable free support for the last three years and that is just the beginning 
 In these difficult and restless days we stand beside you. We do not judge bad english writing.
 We are here for you, no matter who you are.
 
-Navigate through the Iris github [repository](https://github.com/kataras/iris) to see by yourself the features and the hard work that we putted to improve how the internet is built.
+Navigate through the Iris github [repository](https://github.com/kataras/iris) to see by yourself the features and the hard work that we putted to improve how the web is built.
 
 ### Read the latest and greatest features and get migration help
 * [HISTORY](https://github.com/kataras/iris/blob/master/HISTORY.md) file is your best friend, it contains the changelog, information about the latest features and changes to the framework.

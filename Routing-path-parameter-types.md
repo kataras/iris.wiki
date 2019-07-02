@@ -9,7 +9,7 @@ otherwise it pre-compiles the regexp and adds the necessary middleware(s). That 
 
 ## Parameters
 
-A path parameter's name should contain only alphabetical letters or digits. Symbols like  '_' are NOT allowed.
+A path parameter's name should contain only alphabetical letters. Numbers or symbols like  '_' are NOT allowed.
 
 Do not confuse `ctx.Params()` with `ctx.Values()`.
 
@@ -79,7 +79,8 @@ latLonRegex, _ := regexp.Compile(latLonExpr)
 // MatchString is a type of func(string) bool, so we use it as it is.
 app.Macros().Get("string").RegisterFunc("coordinate", latLonRegex.MatchString)
 
-app.Get("/coordinates/{lat:string coordinate()}/{lon:string coordinate()}", func(ctx iris.Context) {
+app.Get("/coordinates/{lat:string coordinate()}/{lon:string coordinate()}",
+func(ctx iris.Context) {
     ctx.Writef("Lat: %s | Lon: %s", ctx.Params().Get("lat"), ctx.Params().Get("lon"))
 })
 ```
@@ -88,7 +89,8 @@ Register your custom macro function which accepts two int arguments.
 
 ```go
 
-app.Macros().Get("string").RegisterFunc("range", func(minLength, maxLength int) func(string) bool {
+app.Macros().Get("string").RegisterFunc("range",
+func(minLength, maxLength int) func(string) bool {
     return func(paramValue string) bool {
         return len(paramValue) >= minLength && len(paramValue) <= maxLength
     }
@@ -104,7 +106,8 @@ app.Get("/limitchar/{name:string range(1,200) else 400}", func(ctx iris.Context)
 Register your custom macro function which accepts a slice of strings `[...,...]`.
 
 ```go
-app.Macros().Get("string").RegisterFunc("has", func(validNames []string) func(string) bool {
+app.Macros().Get("string").RegisterFunc("has",
+func(validNames []string) func(string) bool {
     return func(paramValue string) bool {
         for _, validName := range validNames {
             if validName == paramValue {
@@ -116,9 +119,9 @@ app.Macros().Get("string").RegisterFunc("has", func(validNames []string) func(st
     }
 })
 
-app.Get("/static_validation/{name:string has([kataras,gerasimos,maropoulos])}", func(ctx iris.Context) {
+app.Get("/static_validation/{name:string has([kataras,maropoulos])}", func(ctx iris.Context) {
     name := ctx.Params().Get("name")
-    ctx.Writef(`Hello %s | the name should be "kataras" or "gerasimos" or "maropoulos"
+    ctx.Writef(`Hello %s | the name should be "kataras" or "maropoulos"
     otherwise this handler will not be executed`, name)
 })
 ```
@@ -156,4 +159,4 @@ func main() {
 }
 ```
 
-> When parameter type is missing then defaults to `string`, therefore `{name:string}` and `{name}` do the same exactly thing.
+> When parameter type is missing then it defaults to the `string` one, therefore `{name:string}` and `{name}` refers to the same exactly thing.

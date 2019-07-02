@@ -5,6 +5,6 @@
 * [[Routing]]
     * [[Path Parameter Types|Routing-path-parameter-types]]
     * [[Reverse Lookups|Routing-reverse-lookups]]
-    * [[Use and Write middleware|Routing-middleware]]
+    * [[Middleware|Routing-middleware]]
     * [[Custom error handlers|Routing-error-handlers]]
     * [[Wrap the Router|Routing-wrap-the-router]]

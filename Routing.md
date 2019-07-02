@@ -34,8 +34,8 @@ All HTTP methods are supported, developers can also register handlers on the sam
 
 The first parameter is the HTTP Method,
 second parameter is the request path of the route,
-third variadic parameter should contains one or more iris.Handler executed
-by the registered order when a user requests for that specific resouce path from the server.
+third variadic parameter should contain one or more `iris.Handler` executed
+by the registered order when a client requests for that specific resouce path from the server.
 
 Example code:
 

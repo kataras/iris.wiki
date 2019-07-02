@@ -69,14 +69,14 @@ func main() {
     app.Get("/", indexHandler)
     app.Get("/contact", contactHandler)
 
-    // Order of those calls doesn't matter, `UseGlobal` and `DoneGlobal`
-    // are applied to existing routes and future routes.
+    // Order of those calls does not matter,
+    // `UseGlobal` and `DoneGlobal` are applied to existing routes
+    // and future routes also.
     //
     // Remember: the `Use` and `Done` are applied to the current party's and its children,
-    // so if we used the `app.Use/Don`e before the routes registration
-    // it would work like UseGlobal/DoneGlobal in this case, because the `app` is the root party.
-    //
-    // See `app.Party/PartyFunc` for more.
+    // so if we used the `app.Use/Done before the routes registration
+    // it would work like UseGlobal/DoneGlobal in this case,
+    // because the `app` is the root "Party".
     app.UseGlobal(before)
     app.DoneGlobal(after)
 
@@ -106,9 +106,19 @@ func contactHandler(ctx iris.Context) {
 }
 ```
 
-Any third-party middleware that written for `net/http` is automatic compatible with Iris using the `iris.FromStd(aThirdPartyMiddleware)`. Remember, `ctx.ResponseWriter()` and `ctx.Request()` returns the same `net/http` input arguments for an `http.Handler`. See [here](https://github.com/kataras/iris/tree/master/_examples/convert-handlers) for an example.
+You could also use the `ExecutionRules` to force Done handlers to be executed without the need of `ctx.Next()` in your route handlers, do it like this:
+
+```go
+app.SetExecutionRules(iris.ExecutionRules{
+    // Begin: ...
+    // Main:  ...
+    Done: iris.ExecutionOptions{Force: true},
+})
+```
 
 ---------------------
+
+Any third-party middleware that written for `net/http` is automatic compatible with Iris using the `iris.FromStd(aThirdPartyMiddleware)`. Remember, `ctx.ResponseWriter()` and `ctx.Request()` returns the same `net/http` input arguments for an `http.Handler`. See [here](https://github.com/kataras/iris/tree/master/_examples/convert-handlers) for an example.
 
 Here is a list of some handlers made specifically for Iris:
 
