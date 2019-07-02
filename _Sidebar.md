@@ -9,3 +9,4 @@
     * [[Middleware|Routing-middleware]]
     * [[Custom error handlers|Routing-error-handlers]]
     * [[Wrap the Router|Routing-wrap-the-router]]
+    * [[Dependency Injection|Routing-dependency-injection]]

@@ -14,7 +14,8 @@ This wiki is the main source of documentation for **developers** working with (o
     * [[Middleware|Routing-middleware]]
     * [[Handle HTTP errors|Routing-error-handlers]]
     * [[Wrap the Router|Routing-wrap-the-router]]
+    * [[Dependency Injection|Routing-dependency-injection]]
 
 ## Runnable Examples
 
-We've crafted more than 100 ready to run examples for your learning curve. Navigate through <https://github.com/kataras/iris/tree/master/_examples>.
+We've crafted more than 100 ready to run examples for your learning curve. [Browse through them](https://github.com/kataras/iris/tree/master/_examples).
