@@ -119,7 +119,8 @@ func(validNames []string) func(string) bool {
     }
 })
 
-app.Get("/static_validation/{name:string has([kataras,maropoulos])}", func(ctx iris.Context) {
+app.Get("/static_validation/{name:string has([kataras,maropoulos])}",
+func(ctx iris.Context) {
     name := ctx.Params().Get("name")
     ctx.Writef(`Hello %s | the name should be "kataras" or "maropoulos"
     otherwise this handler will not be executed`, name)

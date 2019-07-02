@@ -1,3 +1,4 @@
+* [[Home]]
 * [[About]]
 * [[Support]]
 * [[Installing Iris|Installation]]
