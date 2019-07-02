@@ -30,15 +30,15 @@ Below you will see some screenshots designed to facilitate your understanding:
 
 ## 1. Path Parameters - Built-in Dependencies
 
-[[_assets/hero/hero-1-monokai.png]]
+[[_assets/hero-1-monokai.png]]
 
 ## 2. Services - Static Dependencies
 
-[[_assets/hero/hero-2-monokai.png]]
+[[_assets/hero-2-monokai.png]]
 
 ## 3. Per-Request - Dynamic Dependencies
 
-[[_assets/hero/hero-3-monokai.png]]
+[[_assets/hero-3-monokai.png]]
 
 Honestly, `hero funcs` are very easy to understand and when you start using them **you never go back**.
 
