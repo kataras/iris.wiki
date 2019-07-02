@@ -18,6 +18,8 @@ This wiki is the main source of documentation for **developers** working with (o
     * [[Dependency Injection|Routing-dependency-injection]]
 * [[Cookies]]
 
+> This new wiki is a` Work In Progress` in an effort to centralize the documentation and concepts explanation to a single place.
+
 ## Runnable Examples
 
 We've crafted more than 100 ready to run examples for your learning curve. [Browse through them](https://github.com/kataras/iris/tree/master/_examples).
