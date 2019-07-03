@@ -12,6 +12,7 @@
     * [[Handle HTTP errors|Routing-error-handlers]]
     * [[Subdomains|Routing-subdomains]]
     * [[Wrap the Router|Routing-wrap-the-router]]
+    * [[Override Context Methods]|Routing-override-context-methods]
     * [[Dependency Injection|Routing-dependency-injection]]
 * [[API Versioning]]
 * [[Cookies]]
