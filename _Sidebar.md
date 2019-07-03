@@ -4,6 +4,7 @@
 * [[Installing Iris|Installation]]
 * [[Getting Started]]
 * [[Host]]
+* [[Configuration]]
 * [[Routing]]
     * [[Path Parameter Types|Routing-path-parameter-types]]
     * [[Reverse Lookups|Routing-reverse-lookups]]

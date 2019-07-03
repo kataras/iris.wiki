@@ -247,3 +247,5 @@ func main() {
     app.Run(iris.Addr(":8080"), iris.WithoutInterruptHandler)
 }
 ```
+
+Continue reading the [[Configuration]] section to learn about `app.Run`'s second variadic argument.
