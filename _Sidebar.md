@@ -13,7 +13,9 @@
     * [[Subdomains|Routing-subdomains]]
     * [[Wrap the Router|Routing-wrap-the-router]]
     * [[Override Context|Routing-override-context]]
-    * [[Dependency Injection|Routing-dependency-injection]]
 * [[API Versioning]]
 * [[File Server]]
+* [[View]]
+* [[Dependency Injection|dependency-injection]]
+* [[MVC]] **TODO chapter**
 * [[Cookies]]
