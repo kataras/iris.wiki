@@ -65,7 +65,7 @@ Navigate to your program directory, that the `./assets` subdirectory exists and 
 $ go-bindata ./assets/...
 ```
 
-The above creates a genereated go file which contains three main functions: `Asset`, `AssetInfo` and `AssetNames`. Use them on the `DirOptions`:
+The above creates a generated go file which contains three main functions: `Asset`, `AssetInfo` and `AssetNames`. Use them on the `DirOptions`:
 
 ```go
 // [app := iris.New...]
