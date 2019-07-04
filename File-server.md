@@ -59,7 +59,7 @@ Install go-bindata:
 go get -u github.com/go-bindata/go-bindata/...
 ```
 
-Navigate to your system directory, let's say `./assets` and execute:
+Navigate to your program directory, that the `./assets` subdirectory exists and execute:
 
 ```sh
 $ go-bindata ./assets/...
