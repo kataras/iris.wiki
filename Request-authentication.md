@@ -4,7 +4,7 @@ The Iris crypto package offers authentication (with optional encryption in top o
 
 Higher level implementation is also available. The `crypto.SignJSON/VerifyJSON` package-level functions accept JSON payloads.
 
-> You can skip the above section and take ahead to the example code if you already know what you're doing.
+> You can skip the below section and take ahead to the example code if you already know what you're doing.
 
 ## ECDSA Private - Public Key pair
 
@@ -12,7 +12,7 @@ Let's begin by learning how you can generate or parse an existing ECDSA private 
 
 ### Generate
 
-The `MustGenerateKey` package-level function generates an ECDSA public and private key pair. It panics if any error occurred. 
+The `MustGenerateKey` package-level function generates an ECDSA private and public key pair. It panics if any error occurred. 
 
 ```go
 MustGenerateKey() *ecdsa.PrivateKey
@@ -22,7 +22,7 @@ MustGenerateKey() *ecdsa.PrivateKey
 
 However, on a production level application you may have already stored a private key somewhere in the local system or to a database per client.
 
-There are two functions, when you have access to the private key use the `ParsePrivateKey`. Remember, the `*ecdsa.PrivateKey` can provide you its public key through its `.PublicKey` field. Otherwise if you just want the public key use the `ParsePublicKey` instead.
+There are two functions, when you have access to the private key use the `ParsePrivateKey`. Remember, the [*ecdsa.PrivateKey](https://golang.org/pkg/crypto/ecdsa/#PrivateKey) can provide you its public key through its `.PublicKey` field. Otherwise if you just want the public key use the `ParsePublicKey` instead.
 
 ```go
 ParsePrivateKey(key []byte) (*ecdsa.PrivateKey, error)
@@ -38,8 +38,8 @@ Let's continue by taking look at the `SignJSON` and `VerifyJSON` as this is the 
 The `SignJSON` package-level function signs the incoming JSON request payload based on
 a "privateKey" and the "r" (could be ctx.Request().Body).
 
-It generates the signature and returns a `Ticket` structure value.
-The `Ticket` contains the original client's payload raw data
+It generates the signature and returns a `Ticket` structured value.
+The `Ticket` output value contains the original client's payload raw data
 and the generated signature.
 
 ```go
@@ -59,7 +59,7 @@ by reading the "r" which should decodes to a `Ticket`.
 The `Ticket` is verified against the given "publicKey", the `Ticket.Signature` and
 `Ticket.Payload` data (original request's payload data which was signed by `SignJSON`).
 
-Returns true wether the verification succeed or not.
+Returns true whether the verification succeed or not.
 
 The "ptr" input argument should be a pointer to a value of the same payload structure the client signed on.
 
@@ -116,7 +116,7 @@ signedEncryptedData, err := crypto.Marshal(
 
 The `Unmarshal` function verifies the "data" and, optionally, decrypts the output.
 
-Returns returns the signed raw data; without the signature and decrypted if "decrypt" is not nil.
+Returns the signed raw data; without the signature and decrypted if "decrypt" is not nil.
 The second output value reports whether the verification and any decryption of the data succeed or not.
 
 ```go
@@ -186,7 +186,7 @@ type Decryption func(publicKey *ecdsa.PublicKey, data []byte) ([]byte, error)
 
 ### The crypto/gcm subpackage
 
-The underline encryption implementation is done by the `iris/crypto/gcm` package.
+The underline encryption implementation is provided by the `iris/crypto/gcm` package.
 
 We make use of the AES algorithm and the Galois/Counter Mode for our encryption/decription methods. Of course you can use the **`iris/crypto/gcm`** subpackage as standalone to other use cases inside your application as well.
 
@@ -297,7 +297,8 @@ func main() {
         // That is the form of the `crypto.Ticket` structure.
         //
         // However, you are not limited to use that form, another common practise is to
-        // have the signature and the payload we need to check in the same string representation
+        // have the signature and the payload we need to check in the same
+        // string representation
         // and for a better security you add encryption in top of it,
         // so an outsider cannot understand what is what.
         //
@@ -311,7 +312,8 @@ func main() {
         // -
         // So we will check if a url parameter is given, if so we will combine the signature and
         // the body into one slice of bytes
-        // and we will make use of the `crypto.Unmarshal` instead of the `crypto.VerifyJSON`.
+        // and we will make use of the `crypto.Unmarshal` instead
+        // of the `crypto.VerifyJSON`.
         // -
         if signature := ctx.URLParam("signature"); signature != "" {
             payload, err := ioutil.ReadAll(ctx.Request().Body)
@@ -358,24 +360,29 @@ func main() {
     // http://localhost:8080/auth/json
     // 2. The result will be something like this:
     // {"payload":{"key":"this is a key","value":"this is a value"},\
-    // "signature":"UgXgbXXvs9nAB3Pg0mG1WR0KBn2KpD/xBIsyOv1o4ZpzKs45hB/yxXiGN1k4Y+mgjdBxP6Gg26qajK6216pAGA=="}
+    // "signature":"UgXgbXXvs9nAB3Pg0mG1WR0KBn2KpD/
+    // xBIsyOv1o4ZpzKs45hB/yxXiGN1k4Y+mgjdBxP6Gg26qajK6216pAGA=="}
     // 3. Copy-paste the whole result and do:
     // curl -X POST -H "Content-Type: application/json" -d\
     // '{"payload":{"key":"this is a key","value":"this is a value"},\
-    // "signature":"UgXgbXXvs9nAB3Pg0mG1WR0KBn2KpD/xBIsyOv1o4ZpzKs45hB/yxXiGN1k4Y+mgjdBxP6Gg26qajK6216pAGA=="}'\
+    // "signature":"UgXgbXXvs9nAB3Pg0mG1WR0KBn2KpD/
+    // xBIsyOv1o4ZpzKs45hB/yxXiGN1k4Y+mgjdBxP6Gg26qajK6216pAGA=="}'\
     // http://localhost:8080/verify/json
     // 4. Or pass by ?signature encoded URL parameter:
     // curl -X POST -H "Content-Type: application/json" -d\
     // '{"key": "this is a key", "value": "this is a value"}'\
-    // http://localhost:8080/verify/json?signature=UgXgbXXvs9nAB3Pg0mG1WR0KBn2KpD%2FxBIsyOv1o4ZpzKs45hB%2FyxX
+    // http://localhost:8080/verify/json?
+    // signature=UgXgbXXvs9nAB3Pg0mG1WR0KBn2KpD%2FxBIsyOv1o4ZpzKs45hB%2FyxX
     // iGN1k4Y%2BmgjdBxP6Gg26qajK6216pAGA%3D%3D
     // 5. At both cases the result should be:
     // {"key":"this is a key","value":"this is a value"}
     // Otherise the verification failed.
     //
-    // Note that each time server is restarted a new private and public key pair is generated,
+    // Note that each time server is restarted
+    // a new private and public key pair is generated,
     // look at the start of the program.
     app.Run(iris.Addr(":8080"))
 }
 ```
+
 You can read more examples and run testable code at the `iris/crypto`, `iris/crypto/sign` and `iris/crypto/gcm` packages themselves.
