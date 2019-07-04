@@ -27,7 +27,7 @@ import (
 type MyContext struct {
     // Embed the `context.Context` - 
     // It's totally optional but you will need this if you
-    // don' want to override all the context's methods!
+    // don't want to override all the context's methods!
     context.Context
 }
 
