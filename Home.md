@@ -17,9 +17,10 @@ This wiki is the main source of documentation for **developers** working with (o
     * [[Handle HTTP errors|Routing-error-handlers]]
     * [[Subdomains|Routing-subdomains]]
     * [[Wrap the Router|Routing-wrap-the-router]]
-    * [[Override Context Methods|Routing-override-context-methods]]
+    * [[Override Context|Routing-override-context]]
     * [[Dependency Injection|Routing-dependency-injection]]
 * [[API Versioning]]
+* [[File Server]]
 * [[Cookies]]
 
 > This new wiki is a `Work In Progress` in an effort to centralize the documentation and concepts explanation into a single place.
