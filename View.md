@@ -44,7 +44,7 @@ ctx.ViewData("message", "Hello world!")
 To bind a Go **model** to a view you have two options:
 
 - `ctx.ViewData("user", User{})` - variable binding as `{{.user.Name}}` for example
-- `ctx.View("hello.html", User{})` - root binding as `{{.Name}}` for example.
+- `ctx.View("user-page.html", User{})` - root binding as `{{.Name}}` for example.
 
 To **add a template function** use the `AddFunc` method of the preferred view engine.
 
@@ -55,13 +55,13 @@ tmpl.AddFunc("greet", func(s string) string {
 })
 ```
 
-To **reload on local file changes** call the view enginne's `Reload` method.
+To **reload on local file changes** call the view engine's `Reload` method.
 
 ```go
 tmpl.Reload(true)
 ```
 
-To use **embedded** files and not depend on local file system use the [go-bindata](https://github.com/go-bindata/go-bindata) external tool and pass its `Asset` and `AssetNames` functions to the `Binary` method of the preferred view engine.
+To use **embedded** templates and not depend on local file system use the [go-bindata](https://github.com/go-bindata/go-bindata) external tool and pass its `Asset` and `AssetNames` functions to the `Binary` method of the preferred view engine.
 
 ```go
 tmpl.Binary(Asset, AssetNames)

@@ -14,6 +14,7 @@
     * [[Wrap the Router|Routing-wrap-the-router]]
     * [[Override Context|Routing-override-context]]
 * [[API Versioning]]
+* [[Request Authentication]]
 * [[File Server]]
 * [[View]]
 * [[Dependency Injection|dependency-injection]]
