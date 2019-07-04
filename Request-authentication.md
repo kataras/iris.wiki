@@ -310,7 +310,8 @@ func main() {
         // Unmarshal's last input argument,
         // see more about this at the iris/crypto/gcm subpackage for ready-to-use solutions.
         // -
-        // So we will check if a url parameter is given, if so we will combine the signature and
+        // So we will check if a url parameter is given, if so we will combine
+        // the signature and
         // the body into one slice of bytes
         // and we will make use of the `crypto.Unmarshal` instead
         // of the `crypto.VerifyJSON`.
