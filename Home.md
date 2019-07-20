@@ -29,7 +29,7 @@ This wiki is the main source of documentation for **developers** working with (o
 * [[Dependency Injection|dependency-injection]]
 * [[MVC]] **TODO chapter**
 * [[Cookies]]
-
+* [[Testing]]
 
 > This new wiki is a `Work In Progress` in an effort to centralize the documentation and concepts explanation into a single place.
 
