@@ -4,6 +4,7 @@
 * [[Installing Iris|Installation]]
 * [[Getting Started]]
 * [[Host]]
+    * [[Automatic Public Domain with TLS|Automatic-public-address]]
 * [[Configuration]]
 * [[Routing]]
     * [[Path Parameter Types|Routing-path-parameter-types]]

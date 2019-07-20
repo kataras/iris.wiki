@@ -9,6 +9,7 @@ This wiki is the main source of documentation for **developers** working with (o
 * [[Installing Iris|Installation]]
 * [[Getting Started]]
 * [[Host]]
+    * [[Automatic Public Domain with TLS|Automatic-public-address]]
 * [[Configuration]]
 * [[Routing]]
     * [[Path Parameter Types|Routing-path-parameter-types]]
