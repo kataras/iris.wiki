@@ -1,9 +1,6 @@
 Check out the hottest news about Iris and its Community.
 
-Do you want to write an Article about Iris but you neeed a kind of assistance or help?
-Have you already written one that's not listed here?
-
-Contact via [e-mail](mailto:kataras2006@hotmail.com?subject=Iris%20Web%20Framework%20Press) to help you out.
+Prepare a cup of coffee or tea, whatever pleases you the most, and read some articles we found for you.
 
 * [A URL Shortener Service using Go, Iris and Bolt (Updated)](https://bit.ly/2KeP6pE)
 * [CRUD REST API in Iris (a framework for golang)](https://bit.ly/2X9EsXl)
@@ -18,4 +15,11 @@ Contact via [e-mail](mailto:kataras2006@hotmail.com?subject=Iris%20Web%20Framewo
 * [Iris Go vs .NET Core Kestrel in terms of HTTP performance](https://bit.ly/2WBqucu)
 * [How to Turn an Android Device into a Web Server](https://bit.ly/2Icl5EM)
 
-Source: <https://iris-go.com/press>
+-------
+
+Do you want to write an Article about Iris but you neeed a kind of assistance or help?
+Have you already written one that's not listed here?
+
+Contact via [e-mail](mailto:kataras2006@hotmail.com?subject=Iris%20Web%20Framework%20Press) to help you out.
+
+> <https://iris-go.com/press>
