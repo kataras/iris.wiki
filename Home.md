@@ -5,6 +5,7 @@ This wiki is the main source of documentation for **developers** working with (o
 ## Table of Contents
 
 * [[About]]
+* [[Benchmarks]]
 * [[Support]]
 * [[Installing Iris|Installation]]
 * [[Getting Started]]
@@ -32,9 +33,8 @@ This wiki is the main source of documentation for **developers** working with (o
 * [[MVC]] **TODO chapter**
 * [[Cookies]]
 * [[Testing]]
+* [Examples](https://github.com/kataras/iris/tree/master/_examples)
+* [[Starter Kits]]
+* [[Publications]]
 
 > This new wiki is a `Work In Progress` in an effort to centralize the documentation and concepts explanation into a single place.
-
-## Runnable Examples
-
-We've crafted more than 100 ready to run examples for your learning curve. [Browse through them](https://github.com/kataras/iris/tree/master/_examples).

@@ -1,5 +1,6 @@
 * [[Home]]
 * [[About]]
+* [[Benchmarks]]
 * [[Support]]
 * [[Installing Iris|Installation]]
 * [[Getting Started]]
@@ -27,3 +28,6 @@
 * [[MVC]] **TODO chapter**
 * [[Cookies]]
 * [[Testing]]
+* [Examples](https://github.com/kataras/iris/tree/master/_examples)
+* [[Starter Kits]]
+* [[Publications]]
