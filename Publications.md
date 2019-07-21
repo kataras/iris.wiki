@@ -1,5 +1,3 @@
-Check out the hottest news about Iris and its Community.
-
 Prepare a cup of coffee or tea, whatever pleases you the most, and read some articles we found for you.
 
 * [A URL Shortener Service using Go, Iris and Bolt (Updated)](https://bit.ly/2KeP6pE)

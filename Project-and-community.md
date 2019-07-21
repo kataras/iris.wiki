@@ -6,6 +6,8 @@ Let's build the future of web together.
 
 To get involved, share your ideas, and collaborate with us, head to our [Contributing](https://github.com/kataras/iris/blob/master/CONTRIBUTING.md) home page.
 
+[List of all Contributors](https://github.com/kataras/iris/graphs/contributors)
+
 ## Tell the world
 
 Using Iris in your company or a projects of yours? Add your site [to our list](Our-users)!
