@@ -13,11 +13,20 @@ Prepare a cup of coffee or tea, whatever pleases you the most, and read some art
 * [Iris Go vs .NET Core Kestrel in terms of HTTP performance](https://bit.ly/2WBqucu)
 * [How to Turn an Android Device into a Web Server](https://bit.ly/2Icl5EM)
 
--------
 
-Do you want to write an Article about Iris but you neeed a kind of assistance or help?
-Have you already written one that's not listed here?
+## Video Courses
+
+| Description | Link | Author | Year |
+| -----------|-------------|-------------|-----|
+| Installing Iris | https://bit.ly/2KhgB1J | WarnabiruTV | 2018 |
+| Iris & Mongo DB Complete | https://bit.ly/2IcXZOu | Musobar Media | 2018 |
+| Quick Start with Iris | https://bit.ly/2wQIrJw | J-Secur1ty | **2019** |
+| Getting Started with Iris | https://bit.ly/2XGafMv | stephgdesign | 2018 |
+
+-------
 
 Contact via [e-mail](mailto:kataras2006@hotmail.com?subject=Iris%20Web%20Framework%20Press) to help you out.
 
-> <https://iris-go.com/press>
+- Do you want to write an Article about Iris but you neeed a kind of assistance or help?
+- Have you already written one that's not listed here?
+- Did you create a video course about Iris that it's not listed here?
