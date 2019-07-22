@@ -29,7 +29,7 @@ This wiki is the main source of documentation for **developers** working with (o
 * [[Cache]]
 * [[File Server]]
 * [[View]]
-* [[Dependency Injection|dependency-injection]]
+* [[Dependency Injection|Dependency-Injection]]
 * [[MVC]] **TODO chapter**
 * [[Cookies]]
 * [[Testing]]

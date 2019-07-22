@@ -24,7 +24,7 @@
 * [[Cache]]
 * [[File Server]]
 * [[View]]
-* [[Dependency Injection|dependency-injection]]
+* [[Dependency Injection|Dependency-Injection]]
 * [[MVC]] **TODO chapter**
 * [[Cookies]]
 * [[Testing]]
