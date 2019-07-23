@@ -1,5 +1,3 @@
-#MVC
-
 [[_assets/web_mvc_diagram.png]]
 
 Using Iris MVC for code reuse.
