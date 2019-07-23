@@ -37,8 +37,6 @@ This wiki is the main source of documentation for **developers** working with (o
 * [[Dependency Injection|Dependency-Injection]]
 * [[MVC]]
 * [[Testing]]
-* [Examples](https://github.com/kataras/iris/tree/master/_examples)
+* [➲ Examples](https://github.com/kataras/iris/tree/master/_examples)
 * [[Starter Kits]]
 * [[Publications]]
-
-> This new wiki is a `Work In Progress` in an effort to centralize the documentation and concepts explanation into a single place.
