@@ -15,6 +15,7 @@
     * [[Subdomains|Routing-subdomains]]
     * [[Wrap the Router|Routing-wrap-the-router]]
     * [[Override Context|Routing-override-context]]
+    * [Context Methods|Routing-context-methods]
 * [[API Versioning]]
 * [[HTTP Referer]]
 * [[Request Authentication]]
