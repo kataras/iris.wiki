@@ -20,7 +20,7 @@ This wiki is the main source of documentation for **developers** working with (o
     * [[Subdomains|Routing-subdomains]]
     * [[Wrap the Router|Routing-wrap-the-router]]
     * [[Override Context|Routing-override-context]]
-    * [Context Methods|Routing-context-methods]
+    * [[Context Methods|Routing-context-methods]]
 * [[API Versioning]]
 * [[HTTP Referer]]
 * [[Request Authentication]]
