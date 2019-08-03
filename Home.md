@@ -22,6 +22,7 @@ This wiki is the main source of documentation for **developers** working with (o
     * [[Override Context|Routing-override-context]]
     * [[Context Methods|Routing-context-methods]]
 * [[API Versioning]]
+* [[Content Negotiation]]
 * [[HTTP Referer]]
 * [[Request Authentication]]
 * [[URL Query Parameters]]

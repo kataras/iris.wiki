@@ -17,6 +17,7 @@
     * [[Override Context|Routing-override-context]]
     * [[Context Methods|Routing-context-methods]]
 * [[API Versioning]]
+* [[Content Negotiation]]
 * [[HTTP Referer]]
 * [[Request Authentication]]
 * [[URL Query Parameters]]
