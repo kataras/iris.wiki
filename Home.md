@@ -23,6 +23,7 @@ This wiki is the main source of documentation for **developers** working with (o
     * [[Context Methods|Routing-context-methods]]
 * [[API Versioning]]
 * [[Content Negotiation]]
+* [[Response Recorder]]
 * [[HTTP Referer]]
 * [[Request Authentication]]
 * [[URL Query Parameters]]

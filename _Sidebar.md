@@ -18,6 +18,7 @@
     * [[Context Methods|Routing-context-methods]]
 * [[API Versioning]]
 * [[Content Negotiation]]
+* [[Response Recorder]]
 * [[HTTP Referer]]
 * [[Request Authentication]]
 * [[URL Query Parameters]]
