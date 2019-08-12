@@ -69,7 +69,7 @@ func fireProblem(ctx iris.Context) {
 }
 ```
 
-**Output**
+**Outputs "application/problem+json"**
 
 ```json
 {
