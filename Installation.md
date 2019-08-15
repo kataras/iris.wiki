@@ -3,7 +3,7 @@ Iris is a cross-platform software.
 The only requirement is the [Go Programming Language](https://golang.org/dl/), version 1.12 and above.
 
 ```sh
-$ go get github.com/kataras/iris@v11.2.6
+$ go get github.com/kataras/iris@v11.2.7
 ```
 
 Or inside your `go.mod` file:
@@ -14,7 +14,7 @@ module your_project_name
 go 1.12
 
 require (
-    github.com/kataras/iris v11.2.6
+    github.com/kataras/iris v11.2.7
 )
 ```
 
