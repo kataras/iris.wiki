@@ -1,5 +1,7 @@
 Prepare a cup of coffee or tea, whatever pleases you the most, and read some articles we found for you.
 
+* [Golang Iris Web Course 2019](https://bit.ly/web-course-2019)
+* [Iris version 11.2 released](https://bit.ly/iris112)
 * [A URL Shortener Service using Go, Iris and Bolt (Updated)](https://bit.ly/2KeP6pE)
 * [CRUD REST API in Iris (a framework for golang)](https://bit.ly/2X9EsXl)
 * [Monitor APIs in realtime using Go and Iris](https://pusher.com/tutorials/monitor-api-go)
@@ -18,9 +20,10 @@ Prepare a cup of coffee or tea, whatever pleases you the most, and read some art
 
 | Description | Link | Author | Year |
 | -----------|-------------|-------------|-----|
+| Web Course | https://bit.ly/web-course-2019 | TechMaster | **2019** |
+| Quick Start with Iris | https://bit.ly/2wQIrJw | J-Secur1ty | **2019** |
 | Installing Iris | https://bit.ly/2KhgB1J | WarnabiruTV | 2018 |
 | Iris & Mongo DB Complete | https://bit.ly/2IcXZOu | Musobar Media | 2018 |
-| Quick Start with Iris | https://bit.ly/2wQIrJw | J-Secur1ty | **2019** |
 | Getting Started with Iris | https://bit.ly/2XGafMv | stephgdesign | 2018 |
 
 -------
