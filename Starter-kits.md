@@ -1,7 +1,8 @@
 | Project | Description | Stars | Author |
 | --------|-------------|-------|--------|
+| [snowlyg/IrisApiProject](https://bit.ly/2IaL1R6) | Iris + gorm + JWT + sqlite3 | 282 | @snowlyg |
+| [zuoyanart/pizzaCmsApi](https://bit.ly/36EPYvD) | RESTful power by Iris | 37 | @zuoyanart |
 | [wx85278161/go-iris-vue](https://bit.ly/2C0mgmS) | Iris + Vue + Casbin + JWT | 46 | @wx85278161 |
-| [snowlyg/IrisApiProject](https://bit.ly/2IaL1R6) | Iris + gorm + jwt + sqlite3 | 278 | @snowlyg |
 | [yz124/superstar](https://bit.ly/2WF4ZfK) | Iris + xorm to implement the star library | 91 | @yz124 |
 | [pusher.com](https://pusher.com/tutorials/monitor-api-go) | A realtime API monitor written with go | 5 | @neoighodaro |
 | [jebzmos4/Iris-golang](https://bit.ly/2XFyESo) | A basic CRUD API in golang with Iris | 8 | @jebzmos4 |
