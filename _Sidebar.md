@@ -16,6 +16,7 @@
     * [[Wrap the Router|Routing-wrap-the-router]]
     * [[Override Context|Routing-override-context]]
     * [[Context Methods|Routing-context-methods]]
+* [[HTTP Method Override]]
 * [[API Versioning]]
 * [[Content Negotiation]]
 * [[Response Recorder]]
