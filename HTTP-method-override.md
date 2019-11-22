@@ -26,7 +26,9 @@ func main() {
         // Default values. 
         // 
         // methodoverride.Methods(http.MethodPost), 
-        // methodoverride.Headers("X-HTTP-Method", "X-HTTP-Method-Override", "X-Method-Override"), 
+        // methodoverride.Headers("X-HTTP-Method",
+        //                        "X-HTTP-Method-Override",
+        //                        "X-Method-Override"), 
         // methodoverride.FormField("_method"), 
         // methodoverride.Query("_method"), 
     ) 
