@@ -35,6 +35,8 @@
 * [[Websockets]]
 * [[Dependency Injection|Dependency-Injection]]
 * [[MVC]]
+* [[Sitemap]]
+* [[Localization]]
 * [[Testing]]
 * [Examples](https://github.com/kataras/iris/tree/master/_examples)
 * [[Starter Kits]]

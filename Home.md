@@ -40,6 +40,8 @@ This wiki is the main source of documentation for **developers** working with (o
 * [[Websockets]]
 * [[Dependency Injection|Dependency-Injection]]
 * [[MVC]]
+* [[Sitemap]]
+* [[Localization]]
 * [[Testing]]
 * [➲ Examples](https://github.com/kataras/iris/tree/master/_examples)
 * [[Starter Kits]]
