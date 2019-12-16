@@ -27,6 +27,20 @@ func notFound(ctx iris.Context) {
     // when 404 then render the template
     // $views_dir/errors/404.html
     ctx.View("errors/404.html")
+
+    // OR, if you had more paths and you want
+    // to suggest relative paths to the user:
+    // suggestPaths := ctx.FindClosest(3)
+    // if len(suggestPaths) == 0 {
+    //     ctx.WriteString("404 not found")
+    //     return
+    // }
+
+    // ctx.HTML("Did you mean?<ul>")
+    // for _, s := range suggestPaths {
+    //     ctx.HTML(`<li><a href="%s">%s</a></li>`, s, s)
+    // }
+    // ctx.HTML("</ul>")
 }
 
 func internalServerError(ctx iris.Context) {
