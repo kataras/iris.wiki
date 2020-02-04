@@ -4,4 +4,6 @@ Simply edit this wiki page and add your own in a list-based form.
 
 ---------------
 
-- your project name or website
+- https://www.cedato.com/
+- https://github.com/peterq/pan-light
+- PUT YOUR PROJECT OR COMPANY HERE
