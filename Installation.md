@@ -20,7 +20,7 @@ module your_project_name
 go 1.13
 
 require (
-    github.com/kataras/iris/v12 v12.1.6
+    github.com/kataras/iris/v12 v12.1.7
 )
 ```
 
