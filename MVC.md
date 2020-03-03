@@ -112,7 +112,7 @@ If `mvc.New(app.Party("/profile")).Handle(new(profile.Controller))`
 
 If `mvc.New(app.Party("/assets")).Handle(new(file.Controller))`
 
-- `func(*Controller) GetByWildard(path string)` - `GET:/assets/{param:path}`
+- `func(*Controller) GetByWildcard(path string)` - `GET:/assets/{param:path}`
 
     Supported types for method functions receivers: int, int64, bool and string.
 
