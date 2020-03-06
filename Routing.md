@@ -38,13 +38,13 @@ However, if you want to **disable path correction** for the requested resources 
 // [app := iris.New...]
 // [...]
 
-app.Run(iris.Addr(":8080"), iris.WithoutPathCorrection)
+app.Listen(":8080", iris.WithoutPathCorrection)
 ```
 
 If you want to keep the same handler and route for `/api/user` and `/api/user/` paths **without redirection**(common scenario) use just the `iris.WithoutPathCorrectionRedirection` option instead:
 
 ```go
-app.Run(iris.Addr(":8080"), iris.WithoutPathCorrectionRedirection)
+app.Listen(":8080", iris.WithoutPathCorrectionRedirection)
 ```
 
 ## API
@@ -165,7 +165,7 @@ func main() {
         ctx.Exec("GET", "/invisible/iris")
     })
 
-    app.Run(iris.Addr(":8080"))
+    app.Listen(":8080")
 }
 ```
 

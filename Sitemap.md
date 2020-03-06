@@ -6,7 +6,7 @@ To enable sitemaps on your web application you should use the `iris.WithSitemap`
 app := iris.New()
 // [...]
 
-app.Run(iris.Addr(":8080"), iris.WithSitemap("http://localhost:8080"))
+app.Listen(":8080", iris.WithSitemap("http://localhost:8080"))
 ```
 
 The application will loop through registered _static_ routes and it will add each one of them to the sitemap file. By default only the `<loc>` XML element will be filled unless the route's fields `LastMod`, `ChangeFreq` or/and `Priority`[*](https://www.sitemaps.org/protocol.html) are set.

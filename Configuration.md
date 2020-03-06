@@ -21,7 +21,7 @@ config := iris.WithConfiguration(iris.Configuration {
   Charset: "UTF-8",
 })
 
-app.Run(iris.Addr(":8080"), config)
+app.Listen(":8080", config)
 ```
 
 ### Load from [YAML](https://yaml.org/)
@@ -41,7 +41,7 @@ File: **main.go**
 
 ```go
 config := iris.WithConfiguration(iris.YAML("./iris.yml"))
-app.Run(iris.Addr(":8080"), config)
+app.Listen(":8080", config)
 ```
 
 ### Load from [TOML](https://github.com/toml-lang/toml)
@@ -65,7 +65,7 @@ File: **main.go**
 
 ```go
 config := iris.WithConfiguration(iris.TOML("./iris.tml"))
-app.Run(iris.Addr(":8080"), config)
+app.Listen(":8080", config)
 ```
 
 ## Using the functional way
@@ -73,7 +73,7 @@ app.Run(iris.Addr(":8080"), config)
 As we already mention, you can pass any number of `iris.Configurator` in the `app.Run`’s second argument. Iris provides an option for each of its `iris.Configuration`’s fields.
 
 ```go
-app.Run(iris.Addr(":8080"), iris.WithoutInterruptHandler,
+app.Listen(":8080", iris.WithoutInterruptHandler,
     iris.WithoutServerError(iris.ErrServerClosed),
     iris.WithoutBodyConsumptionOnUnmarshal,
     iris.WithoutAutoFireStatusCode,
@@ -91,7 +91,7 @@ configuration options without even a glitch to the documentation.
 The `iris.Configuration` contains a field called `Other map[string]interface{}` which accepts any custom `key:value` option, therefore you can use that field to pass specific values that your app expects based on the custom requirements.
 
 ```go
-app.Run(iris.Addr(":8080"), 
+app.Listen(":8080", 
     iris.WithOtherValue("ServerName", "my amazing iris server"),
     iris.WithOtherValue("ServerOwner", "admin@example.com"),
 )

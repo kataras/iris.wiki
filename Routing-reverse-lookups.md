@@ -25,7 +25,7 @@ func main() {
     app.Get("/about", h).Name = "about"
     app.Get("/page/{id}", h).Name = "page"
 
-    app.Run(iris.Addr(":8080"))
+    app.Listen(":8080")
 }
 ```
 

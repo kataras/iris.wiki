@@ -97,7 +97,7 @@ func main() {
         })
     })
 
-    app.Run(iris.Addr(":8080"))
+    app.Listen(":8080")
 }
 ```
 
@@ -125,7 +125,7 @@ func main() {
             id, page, name, message)
     })
 
-    app.Run(iris.Addr(":8080"))
+    app.Listen(":8080")
 }
 ```
 
@@ -183,7 +183,7 @@ func main() {
         ctx.UploadFormFiles("./uploads", beforeSave)
     })
 
-    app.Run(iris.Addr(":8080"))
+    app.Listen(":8080")
 }
 
 func beforeSave(ctx iris.Context, file *multipart.FileHeader) {

@@ -20,7 +20,7 @@ Follow the steps below to, temporarily, convert your local Iris web server to a 
 Full `Tunneling` configuration:
 
 ```go
-app.Run(iris.Addr(":8080"), iris.WithConfiguration(
+app.Listen(":8080", iris.WithConfiguration(
 	iris.Configuration{
 		Tunneling: iris.TunnelingConfiguration{
 			AuthToken:    "my-ngrok-auth-client-token",

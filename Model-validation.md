@@ -91,7 +91,7 @@ func main() {
         // [save user to database...]
     })
 
-    app.Run(iris.Addr(":8080"))
+    app.Listen(":8080")
 }
 
 func UserStructLevelValidation(sl validator.StructLevel) {

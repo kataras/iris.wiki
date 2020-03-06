@@ -20,7 +20,7 @@ func main(){
     // defaults to < 200 || >= 400:
     // app.OnAnyErrorCode(handler)
     app.Get("/", index)
-    app.Run(iris.Addr(":8080"))
+    app.Listen(":8080")
 }
 
 func notFound(ctx iris.Context) {

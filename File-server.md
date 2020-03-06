@@ -48,7 +48,7 @@ app := iris.New()
 
 app.HandleDir("/static", "./assets")
 
-app.Run(iris.Addr(":8080"))
+app.Listen(":8080")
 ```
 
 Now, if you want to embed the static files to be lived inside the executable build in order to not depend on a system directory you can use a tool like [go-bindata](https://github.com/go-bindata/go-bindata) to convert the files into `[]byte` inside your program. Let's take a quick tutorial on this and how Iris helps to serve those data.
