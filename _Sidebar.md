@@ -35,6 +35,7 @@
 * [[Websockets]]
 * [[Dependency Injection|Dependency-Injection]]
 * [[MVC]]
+* [[gRPC]]
 * [[Sitemap]]
 * [[Localization]]
 * [[Testing]]

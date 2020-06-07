@@ -8,20 +8,30 @@ by passing a network address with form of "hostname:ip". With Iris
 we use the `iris.Addr` which is an `iris.Runner` type
 
 ```go
+import "github.com/kataras/iris/v12"
+```
+
+```go
+app := iris.New()
 // Listening on tcp with network address 0.0.0.0:8080.
 //
 // Listen is a shortcut for app.Run(iris.Addr(":8080")).
 app.Listen(":8080")
 ```
 
-Sometimes you have created a standard net/http server somewhere else in your app and want to use that to serve the Iris web app
+Sometimes you choose to have full control over the `http.Server` instance.
+
+```go
+import "net/http"
+```
 
 ```go
 // Same as before but using a custom http.Server which may being used somewhere else too
-app.Run(iris.Server(&http.Server{Addr:":8080"}))
+server := &http.Server{Addr:":8080" /* other fields here */}
+app.Run(iris.Server(server))
 ```
 
-The most advanced usage is to create a custom or a standard `net.Listener` and pass that to `app.Run`
+The most advanced usage is to create a custom `net.Listener` and pass that to `app.Run`.
 
 ```go
 // Using a custom net.Listener
@@ -32,7 +42,7 @@ if err != nil {
 app.Run(iris.Listener(l))
 ```
 
-A more complete example, using the unix-only socket files feature 
+A more complete example, using the unix-only socket files feature.
 
 ```go
 package main
@@ -66,7 +76,7 @@ func main() {
 }
 ```
 
-UNIX and BSD hosts can take advandage of the reuse port feature
+UNIX and BSD hosts can take advandage of the reuse port feature.
 
 ```go
 package main
@@ -115,17 +125,17 @@ func main() {
 
 ### HTTP/2 and Secure
 
-If you have signed file keys you can use the `iris.TLS` to serve `https` based on those certification keys
+If you have local certification and server key files you can use the `iris.TLS` to serve `https://`.
 
 ```go
-// TLS using files
+// TLS using files or raw contents.
 app.Run(iris.TLS("127.0.0.1:443", "mycert.cert", "mykey.key"))
 ```
 
-The method you should use when your app is ready for **production** is the `iris.AutoTLS` which starts a secure server with automated certifications provided by https://letsencrypt.org for **free**
+The method you should use when your app is ready for the outside world is the `iris.AutoTLS` which starts a secure server with certifications provided by https://letsencrypt.org for **free**.
 
 ```go
-// Automatic TLS
+// Automatic TLS.
 app.Run(iris.AutoTLS(":443", "example.com", "admin@example.com"))
 ```
 

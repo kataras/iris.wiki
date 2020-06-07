@@ -1,9 +1,9 @@
-Iris, wisely, not features a builtin data validation. However, you are not limited. In this example we will learn how to use the [**go-playground/validator/v10**](https://github.com/go-playground/validator) for request values validation.
+Iris, wisely, not features a builtin data validation. However, it does allow you to attach a validator which will automatically called on methods like `Context.ReadJSON, ReadXML...`. In this example we will learn how to use the [**go-playground/validator/v10**](https://github.com/go-playground/validator) for request body validation.
 
-Check the full docs on tags usage [here](https://pkg.go.dev/github.com/go-playground/validator/v10@v10.2.0?tab=doc).
+Check the full docs and the struct tags usage [here](https://pkg.go.dev/github.com/go-playground/validator/v10@v10.2.0?tab=doc).
 
 ```sh
-$ go get github.com/go-playground/validator/v10
+$ go get github.com/go-playground/validator/v10@latest
 ```
 
 Note that you need to set the corresponding binding tag on all fields you want to bind. For example, when binding from JSON, set `json:"fieldname"`.
@@ -37,29 +37,26 @@ type Address struct {
     Phone  string `json:"phone" validate:"required"`
 }
 
-// Use a single instance of Validate, it caches struct info.
-var validate *validator.Validate
-
 func main() {
-    validate = validator.New()
+    // Use a single instance of Validate, it caches struct info.
+    v := validator.New()
 
-    // Register validation for 'User'
+    // Register a custom struct validation for 'User'
     // NOTE: only have to register a non-pointer type for 'User', validator
     // internally dereferences during it's type checks.
-    validate.RegisterStructValidation(UserStructLevelValidation, User{})
+    v.RegisterStructValidation(UserStructLevelValidation, User{})
 
     app := iris.New()
+    // Register the validator to the Iris Application.
+    app.Validator = v
+
     app.Post("/user", func(ctx iris.Context) {
         var user User
-        if err := ctx.ReadJSON(&user); err != nil {
-            // [handle error...]
-        }
 
         // Returns InvalidValidationError for bad validation input,
         // nil or ValidationErrors ( []FieldError )
-        err := validate.Struct(user)
+        err := vctx.ReadJSON(&user)
         if err != nil {
-
             // This check is only needed when your code could produce
             // an invalid value for validation such as interface with nil
             // value most including myself do not usually have code like this.
@@ -122,4 +119,4 @@ Example request of JSON form:
 }
 ```
 
-Example can be found at: <https://github.com/kataras/iris/tree/master/_examples/http_request/read-json-struct-validation/main.go>.
+Example can be found at: <https://github.com/kataras/iris/tree/master/_examples/request-body/read-json-struct-validation/main.go>.

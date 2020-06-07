@@ -84,4 +84,4 @@ similar to the `HandleDir`(which sends status OK(200) and browser disk caching i
 func Cache304(expiresEvery time.Duration) Handler
 ```
 
-Examples can be found at: <https://github.com/kataras/iris/tree/master/_examples/cache>.
+Examples can be found at: <https://github.com/kataras/iris/tree/master/_examples/response-writer/cache>.

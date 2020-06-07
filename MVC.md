@@ -16,6 +16,8 @@ with the fastest possible execution.
 
 If you're new to back-end web development read about the MVC architectural pattern first, a good start is that [wikipedia article](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller).
 
+**Note:** Read the [[Dependency Injection]] section before continue.
+
 **Characteristics**
 
 All HTTP Methods are supported, for example if want to serve `GET`
@@ -88,8 +90,7 @@ useful to call middlewares or when many methods use the same collection of data.
 
 Optional `EndRequest(ctx)` function to perform any finalization after any method executed.
 
-Inheritance, recursively, e.g. our [mvc session-controller example](https://github.com/kataras/iris/tree/master/_examples/mvc/session-controller), has the `Session *sessions.Session` as struct field which is filled by the sessions manager's `Start` as a dynamic dependency to the MVC Application:
-`mvcApp.Register(sessions.New(sessions.Config{Cookie: "iris_session_id"}).Start)`.
+Inheritance, recursively, e.g. our [mvc session-controller example](https://github.com/kataras/iris/tree/master/_examples/mvc/session-controller), has the `Session *sessions.Session` as struct field which is filled by the sessions manager.
 
 Access to the dynamic path parameters via the controller's methods' input arguments, no binding is needed.
 When you use the Iris' default syntax to parse handlers from a controller, you need to suffix the methods
@@ -135,7 +136,7 @@ func(c *ExampleController) Get() string |
                                 mvc.Result or (mvc.Result, error)
 ```
 
-Where `mvc.Result` is a `hero.Result` type alias, which is this interface one:
+Where `mvc.Result` is just a type alias of `hero.Result`:
 
 ```go
 type Result interface {
@@ -146,8 +147,7 @@ type Result interface {
 
 ## Example
 
-This example is equivalent to the
-https://github.com/kataras/iris/blob/master/_examples/hello-world/main.go
+This example is equivalent to a simple hello world application.
 
 It seems that additional code you have to write doesn't worth it but remember that, this example
 does not make use of iris mvc features like
@@ -164,7 +164,7 @@ but you can choose
 what suits you best with Iris, low-level handlers: performance
 or high-level controllers: easier to maintain and smaller codebase on large applications.
 
-**Read the comments very careful**
+**Read the comments carefully**
 
 ```go
 package main
@@ -312,6 +312,8 @@ The first comment states this is an [HTTP GET](https://www.w3schools.com/tags/re
 
 Controller knows how to handle the "name" on `GetBy` or the "name" and "numTimes" at `GetWelcomeBy`, because of the `By` keyword, and builds the dynamic route without boilerplate; the third comment specifies an [HTTP GET](https://www.w3schools.com/tags/ref_httpmethods.asp) dynamic method that is invoked by any URL that starts with "/helloworld/welcome" and followed by two more path parts, the first one can accept any value and the second can accept only numbers, i,e: "http://localhost:8080/helloworld/welcome/golang/32719", otherwise a [404 Not Found HTTP Error](https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html#sec10.4.5) will be sent to the client instead.
 
-> The [_examples/mvc](https://github.com/kataras/iris/tree/master/_examples/mvc) and [mvc/controller_test.go](https://github.com/kataras/iris/blob/master/mvc/controller_test.go) files explain each feature with simple paradigms, they show how you can take advandage of the Iris MVC Binder, Iris MVC Models and many more...
+
+> The [_examples/mvc](https://github.com/kataras/iris/tree/master/_examples/mvc) and [mvc/controller_test.go](https://github.com/kataras/iris/blob/master/mvc/controller_test.go) files explain each feature with simple paradigms, they show how you can take advandage of the Iris MVC Binder, Iris MVC Models and more...
 
 > For websocket controller go ahead to the [[Websockets]] chapter instead.
+> For gRPC controller go ahead to the [[gRPC]] chapter instead.

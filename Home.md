@@ -40,6 +40,7 @@ This wiki is the main source of documentation for **developers** working with (o
 * [[Websockets]]
 * [[Dependency Injection|Dependency-Injection]]
 * [[MVC]]
+* [[gRPC]]
 * [[Sitemap]]
 * [[Localization]]
 * [[Testing]]

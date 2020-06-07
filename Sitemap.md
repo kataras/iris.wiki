@@ -17,7 +17,7 @@ app.Get("/home", handler).SetLastMod(time.Now()).SetChangeFreq("hourly").SetPrio
 
 > A static route is exposed on GET HTTP Method and its path does not contain a dynamic parameter. e.g. /home, /about but not /user/{id:uint64} and e.t.c.
 
-See it in action, download and run the **example** from: https://github.com/kataras/iris/tree/master/_examples/sitemap
+See it in action, download and run the **example** from: https://github.com/kataras/iris/tree/master/_examples/routing/sitemap
 
 If the application **is localized** then `iris.WithSitemap` will add `xhtml:link` XML elements to the sitemap file for each translation language as recommended at: https://support.google.com/webmasters/answer/189077?hl=en. Read more about it at the [[Localization]] section.
 

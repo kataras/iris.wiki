@@ -212,4 +212,4 @@ curl -X POST http://localhost:8080/upload \
   -H "Content-Type: multipart/form-data"
 ```
 
-More examples can be found at <https://github.com/kataras/iris/tree/master/_examples/http_request>. 
+More examples can be found at <https://github.com/kataras/iris/tree/master/_examples/request-body> and <https://github.com/kataras/iris/tree/master/_examples/file-server>.

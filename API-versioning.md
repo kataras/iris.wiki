@@ -54,7 +54,7 @@ myMiddleware := func(ctx iris.Context) {
 }
 
 myCustomNotVersionFound := func(ctx iris.Context) {
-    ctx.StatusCode(404)
+    ctx.StatusCode(iris.StatusNotFound)
     ctx.Writef("%s version not found", versioning.GetVersion(ctx))
 }
 

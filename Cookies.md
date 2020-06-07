@@ -4,9 +4,11 @@ However the Iris `Context` provides some helpers to make the most common use cas
 
 ## Set a Cookie
 
-The `SetCookie` method adds a cookie.
+The `SetCookie` and `UpsertCookie` methods add or set (replaces if necessary) a cookie.
 
-Use of the "options" is not required, they can be used to modify the "cookie". You'll see later on what the available options are, custom ones can be added depending on your web application requirements, this also helps to not repeat yourself in a codebase.
+The last argument of "options" is optional. a `CookieOption` can be used to modify the "cookie". You'll see later on what the available options are, custom ones can be added depending on your web application requirements, this also helps to not repeat yourself in a codebase.
+
+Before we continue, the `Context` has a `SetSameSite(http.SameSite)` method too. It sets the ["SameSite"](https://web.dev/samesite-cookies-explained/) cookie field for all cookies to be sent.
 
 ```go
 SetCookie(cookie *http.Cookie, options ...CookieOption)

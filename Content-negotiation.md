@@ -75,8 +75,7 @@ app.Get("/resource2", func(ctx iris.Context) {
 })
 ```
 
-[Read the full example](https://github.com/kataras/iris/blob/8ee0de51c593fe0483fbea38117c3c88e065f2ef/_examples/http_responsewriter/content-negotiation/main.go#L22).
-
+[Read the full example](https://github.com/kataras/iris/blob/master/_examples/response-writer/content-negotiation/main.go#L22).
 
 ## Documentation
 

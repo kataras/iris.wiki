@@ -1,6 +1,6 @@
 # Error handlers
 
-You can define your own handlers when a specific http error code occurs.
+You can define your own handlers when a specific http error code occurs. Error handlers can be registered per `Party`.
 
 Error codes are the http status codes that are bigger than or equal to 400, like 404 not found and 500 internal server error.
 
@@ -13,13 +13,15 @@ import "github.com/kataras/iris/v12"
 
 func main(){
     app := iris.New()
+    app.RegisterView(iris.HTML("./views", ".html"))
+
     app.OnErrorCode(iris.StatusNotFound, notFound)
     app.OnErrorCode(iris.StatusInternalServerError, internalServerError)
-    // to register a handler for all "error"
-    // status codes(kataras/iris/context.StatusCodeNotSuccessful)
-    // defaults to < 200 || >= 400:
+    // to register a handler for all error codes:
     // app.OnAnyErrorCode(handler)
+
     app.Get("/", index)
+
     app.Listen(":8080")
 }
 
@@ -53,6 +55,18 @@ func index(ctx iris.Context) {
 ```
 
 > Learn more about [[View]].
+
+Iris has the `EnablePathIntelligence` option which can be passed to `app.Run/Listen` method to auto-redirect a not found path to its closest match one, e.g `"http://localhost:8080/contac"` to `"http://localhost:8080/contact"`. Enable it:
+
+```go
+app.Listen(":8080", iris.WithPathIntelligence)
+```
+
+You can also force all paths to be lowercased by setting the `ForceLowercaseRouting` option:
+
+```go
+app.Listen(":8080", iris.WithLowercaseRouting, iris.WithPathIntelligence)
+```
 
 ## The Problem type
 

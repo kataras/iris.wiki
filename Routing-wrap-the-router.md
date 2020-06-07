@@ -49,11 +49,11 @@ func newApp() *iris.Application {
         ctx.HTML("<b>Resource Not found</b>")
     })
 
+    app.HandleDir("/", "./public")
+
     app.Get("/profile/{username}", func(ctx iris.Context) {
         ctx.Writef("Hello %s", ctx.Params().Get("username"))
     })
-
-    app.HandleDir("/", "./public")
 
     myOtherHandler := func(ctx iris.Context) {
         ctx.Writef("inside a handler which is fired manually by our custom router wrapper")
@@ -71,8 +71,8 @@ func newApp() *iris.Application {
         if strings.HasPrefix(path, "/other") {
                 // acquire and release a context in order to use it to execute
                 // our custom handler
-                // remember: we use net/http.Handler because here
-                // we are in the "low-level", before the router itself.
+                // remember: if you are going to call just a net/http middleware
+                // then you DONT have to acquire and release the context here.
                 ctx := app.ContextPool.Acquire(w, r)
                 myOtherHandler(ctx)
                 app.ContextPool.Release(ctx)
