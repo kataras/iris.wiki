@@ -25,7 +25,7 @@ This wiki is the main source of documentation for **developers** working with (o
 * [[API Versioning]]
 * [[Content Negotiation]]
 * [[Response Recorder]]
-* [[HTTP Referer]]
+* [[HTTP Referrer]]
 * [[Request Authentication]]
 * [[URL Query Parameters]]
 * [[Forms]]

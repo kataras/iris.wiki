@@ -1,12 +1,13 @@
-The HTTP referer(originally a misspelling of **referrer**) is an optional HTTP header field that identifies the address of the webpage (i.e. the URI or IRI) which is linked to the resource being requested. By checking the referrer, the new webpage can see where the request originated.
+The Referrer-Policy HTTP header controls how much referrer information (sent via the Referer header) should be included with requests.
 
-Read more at [wikipedia](https://en.wikipedia.org/wiki/HTTP_referer)
+Read more at [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy)
 
 --------
 
 Iris uses the [Shopify's goreferrer](https://github.com/Shopify/goreferrer/pull/27) package to expose the `Context.GetReferrer()` method.
 
-The `GetReferrer` Context's method extracts and returns the information from the `"Referer"` header as specified in https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy or by the URL `query parameter "referer"`.
+The `GetReferrer` method extracts and returns the information from the `"Referer"` (or `"Referrer"`) header
+and url query parameter as specified in https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy.
 
 ```go
 GetReferrer() Referrer
@@ -79,9 +80,9 @@ How to `curl`:
 
 ```sh
 curl http://localhost:8080?\
-referer=https://twitter.com/Xinterio/status/1023566830974251008
+referrer=https://twitter.com/Xinterio/status/1023566830974251008
 
 curl http://localhost:8080?\
-referer=https://www.google.com/search?q=Top+6+golang+web+frameworks\
+referrer=https://www.google.com/search?q=Top+6+golang+web+frameworks\
 &oq=Top+6+golang+web+frameworks
 ```

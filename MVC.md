@@ -55,7 +55,7 @@ func (m *MyController) BeforeActivation(b mvc.BeforeActivation) {
     // 2-> Path
     // 3-> The controller's function name to be parsed as handler
     // 4-> Any handlers that should run before the MyCustomHandler
-    b.Handle("GET", "/something/{id:long}", "MyCustomHandler", anyMiddleware...)
+    b.Handle("GET", "/something/{id:int64}", "MyCustomHandler", anyMiddleware...)
 }
 
 // GET: http://localhost:8080/root
@@ -63,7 +63,7 @@ func (m *MyController) Get() string {
 	return "Hey"
 }
 
-// GET: http://localhost:8080/root/something/{id:long}
+// GET: http://localhost:8080/root/something/{id:int64}
 func (m *MyController) MyCustomHandler(id int64) string {
 	return "MyCustomHandler says Hey"
 }
@@ -104,8 +104,8 @@ If `mvc.New(app.Party("/user")).Handle(new(user.Controller))`
 - `func(*Controller) PostLogin()` - `POST:/user/login`
 - `func(*Controller) GetProfileFollowers()` - `GET:/user/profile/followers`
 - `func(*Controller) PostProfileFollowers()` - `POST:/user/profile/followers`
-- `func(*Controller) GetBy(id int64)` - `GET:/user/{param:long}`
-- `func(*Controller) PostBy(id int64)` - `POST:/user/{param:long}`
+- `func(*Controller) GetBy(id int64)` - `GET:/user/{param:int64}`
+- `func(*Controller) PostBy(id int64)` - `POST:/user/{param:int64}`
 
 If `mvc.New(app.Party("/profile")).Handle(new(profile.Controller))`
 
