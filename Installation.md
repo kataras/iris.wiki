@@ -17,10 +17,10 @@ Or edit your project's `go.mod` file.
 ```sh
 module your_project_name
 
-go 1.13
+go 1.14
 
 require (
-    github.com/kataras/iris/v12 v12.1.8
+    github.com/kataras/iris/v12 v12.2.0
 )
 ```
 

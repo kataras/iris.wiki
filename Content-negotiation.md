@@ -15,7 +15,7 @@ Based on:
 - https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Accept-Encoding
 
 Implemented on:
-- https://github.com/kataras/iris/pull/1316/commits/8ee0de51c593fe0483fbea38117c3c88e065f2ef
+- https://github.com/kataras/iris/pull/1316/commits/8ee0de51c593fe0483fbea38117c3c88e065f2ef#diff-15cce7299aae8810bcab9b0bf9a2fdb1
 
 ---------
 
