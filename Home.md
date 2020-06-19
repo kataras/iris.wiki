@@ -1,5 +1,3 @@
-# What is Iris
-
 **Iris** is a free, open-source [Go](https://golang.org) web framework, created by [Gerasimos Maropoulos](https://twitter.com/MakisMaropoulos) and intended for the development of modern web applications.  
   
 **Iris** helps back-end developers to quickly create extremely fast web applications in Go with minimal effort.  

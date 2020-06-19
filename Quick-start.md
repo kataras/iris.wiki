@@ -89,5 +89,5 @@ func main() {
 
 > Wanna re-start your app automatically when source code changes happens? Install the [iris-cli](https://github.com/kataras/iris-cli) tool and execute `iris-cli run` instead of `go run main.go`.
 
-At the next section we will learn more about [Routing](../routing/).
+At the next section we will learn more about [[Routing]].
 
