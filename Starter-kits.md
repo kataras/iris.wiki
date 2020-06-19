@@ -1,5 +1,5 @@
 | Project | Description | Stars | Author |
-| --------|-------------|-------|--------|
+| :--- | :--- | :--- | :--- |
 | [peterq/pan-light](https://bit.ly/33qfKlt) | Baidu network disk unlimited speed client, golang + qt5, cross-platform graphical interface | 10460 | @peterq |
 | [eltaline/wzd](https://github.com/eltaline/wzd) | wZD is a powerful storage and database server, designed for big data storage systems with small and large files for mixed use and dramatically reduces count of small files for extend abilities any normal or clustered POSIX compatible file systems | 68 | @eltaline |
 | [eltaline/ctrl](https://github.com/eltaline/ctrl) | cTRL is a server for remote execution of pending tasks and commands in real time, supporting a queue with continuous thread limiting and throttling | 2 | @eltaline |
@@ -12,7 +12,7 @@
 | [yz124/superstar](https://bit.ly/2WF4ZfK) | Iris + xorm to implement the star library | 105 | @yz124 |
 | [pusher.com](https://pusher.com/tutorials/monitor-api-go) | A realtime API monitor written with go | 5 | @neoighodaro |
 | [jebzmos4/Iris-golang](https://bit.ly/2XFyESo) | A basic CRUD API in golang with Iris | 8 | @jebzmos4 |
-| [gauravtiwari/go_iris_app](https://bit.ly/2XFVYQ4) |  Basic web app built in Iris | 21 | @gauravtiwari |
+| [gauravtiwari/go\_iris\_app](https://bit.ly/2XFVYQ4) | Basic web app built in Iris | 21 | @gauravtiwari |
 | [iris-contrib/Iris-Mini-Social-Network](https://bit.ly/2KJvZn7) | A mini social-network created with the awesome Iris💖💖 | 49 | @iris-contrib |
 | [iris-contrib/iris-starter-kit](https://bit.ly/2ReoGoH) | Iris isomorphic react/hot reloadable/redux/css-modules | 38 | @iris-contrib |
 | [TimothyYe/iris-demo](https://bit.ly/34AJEDw) | Iris demo project | 2 | @TimothyYe |

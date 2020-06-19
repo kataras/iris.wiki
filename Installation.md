@@ -2,37 +2,29 @@ Iris is a cross-platform software.
 
 The only requirement is the [Go Programming Language](https://golang.org/dl/), version 1.13 and above.
 
-```sh
+```bash
 $ go env -w GO111MODULE=on
 ```
 
 ## Install
 
-```sh
-$ go get github.com/kataras/iris/v12@latest
+```bash
+$ go get github.com/kataras/iris/v12@master
 ```
 
 Or edit your project's `go.mod` file.
 
-```sh
+```bash
 module your_project_name
 
 go 1.14
 
 require (
-    github.com/kataras/iris/v12 v12.2.0
+    github.com/kataras/iris/v12 v12.1.9-0.20200618063647-c11725ab44d1
 )
 ```
 
 > `$ go build`
-
-<!-- ## How to update
-
-Here is the go-get command to get the latest and greatest Iris version. Master branch is usually stable enough.
-
-```bash
-$ go get -u github.com/kataras/iris/v12@master
-``` -->
 
 ## Troubleshooting
 
@@ -41,5 +33,3 @@ If you get a network error during installation please make sure you set a valid 
 ```sh
 go env -w GOPROXY=https://goproxy.cn,https://gocenter.io,https://goproxy.io,direct
 ```
-
-Continue by reading our [[Getting Started]] tutorial.

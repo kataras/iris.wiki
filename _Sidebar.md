@@ -1,21 +1,19 @@
-* [[Home]]
-* [[About]]
-* [[Benchmarks]]
-* [[Support]]
-* [[Installing Iris|Installation]]
-* [[Getting Started|Getting-started]]
+* [[What is Iris|Home]]
+* 📌Getting Started
+  * [[Installing Iris|Installation]]
+  * [[Quick start|Quick-start]]
 * [[Host]]
     * [[Automatic Public Domain with TLS|Automatic-public-address]]
 * [[Configuration]]
 * [[Routing]]
-    * [[Path Parameter Types|Routing-path-parameter-types]]
-    * [[Reverse Lookups|Routing-reverse-lookups]]
-    * [[Middleware|Routing-middleware]]
-    * [[Handle HTTP errors|Routing-error-handlers]]
-    * [[Subdomains|Routing-subdomains]]
-    * [[Wrap the Router|Routing-wrap-the-router]]
-    * [[Override Context|Routing-override-context]]
-    * [[Context Methods|Routing-context-methods]]
+  * [[Path Parameter Types|Routing-path-parameter-types]]
+  * [[Reverse Lookups|Routing-reverse-lookups]]
+  * [[Middleware|Routing-middleware]]
+  * [[Handle HTTP errors|Routing-error-handlers]]
+  * [[Subdomains|Routing-subdomains]]
+  * [[Wrap the Router|Routing-wrap-the-router]]
+  * [[Override Context|Routing-override-context]]
+  * [[Context Methods|Routing-context-methods]]
 * [[HTTP Method Override|HTTP-method-override]]
 * [[API Versioning|API-versioning]]
 * [[Content Negotiation|Content-negotiation]]
@@ -30,8 +28,8 @@
 * [[View]]
 * [[Cookies]]
 * [[Sessions]]
-    * [Database](Sessions-database)
-    * [Flash Messages](Sessions-flash-messages)
+  * [Database](Sessions-database)
+  * [Flash Messages](Sessions-flash-messages)
 * [[Websockets]]
 * [[Dependency Injection|Dependency-injection]]
 * [[MVC]]
@@ -39,6 +37,9 @@
 * [[Sitemap]]
 * [[Localization]]
 * [[Testing]]
-* [Examples](https://github.com/kataras/iris/tree/master/_examples)
-* [[Starter Kits|Starter-kits]]
-* [[Publications]]
+* 🤓Resources
+  * [[Starter Kits|Starter-kits]]
+  * [[Publications]]
+  * [[Benchmarks]]
+  * [[Support]]
+  * [Examples](https://github.com/kataras/iris/tree/master/_examples)
