@@ -1,7 +1,7 @@
 Prepare a cup of coffee or tea, whatever pleases you the most, and read some articles we found for you.
 
 * [Go lang: MongoDB, Iris API](https://bit.ly/2TTtbYx)
-* [Golang Iris Web Course 2019](https://bit.ly/web-course-2019)
+* [Learn Iris and Go (Indonesian)](https://techmaster.vn/posts?author=8229)
 * [How to write a Go API Part 1: A Webserver With Iris](https://bit.ly/32xmf4Q)
 * [How to write a Go API Part 2: Database Integration With GORM](https://bit.ly/34PvKxR)
 * [How to write a Go API Part 3: Testing With Dockertest](https://bit.ly/2NoZziF)
@@ -22,7 +22,6 @@ Prepare a cup of coffee or tea, whatever pleases you the most, and read some art
 
 | Description | Link | Author | Year |
 | :--- | :--- | :--- | :--- |
-| Web Course | [https://bit.ly/web-course-2019](https://bit.ly/web-course-2019) | TechMaster | 2019 |
 | Quick Start with Iris | [https://bit.ly/2wQIrJw](https://bit.ly/2wQIrJw) | J-Secur1ty | 2019 |
 | Iris & Mongo DB Complete | [https://bit.ly/2IcXZOu](https://bit.ly/2IcXZOu) | Musobar Media | 2018 |
 | Getting Started with Iris | [https://bit.ly/2XGafMv](https://bit.ly/2XGafMv) | stephgdesign | 2018 |

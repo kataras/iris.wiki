@@ -5,10 +5,9 @@ Simply edit this wiki page and add your own in a list-based form.
 ---------------
 
 - https://www.cedato.com
-- https://github.com/peterq/pan-light
+- https://pan-light.peterq.cn
 - https://mlog.club
 - https://elta.ee
 - https://wzd.dev
 - https://anuncia.do
 - PUT YOUR PROJECT OR COMPANY HERE
-https://github.com/eltaline/ctrl
