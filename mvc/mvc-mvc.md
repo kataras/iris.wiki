@@ -16,7 +16,7 @@ Iris web framework supports Request data, Models, Persistence Data and Binding w
 
 If you're new to back-end web development read about the MVC architectural pattern first, a good start is that [wikipedia article](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller).
 
-**Note:** Read the [Dependency Injection](../dependency-injection/dependency-injection.md) section before continue.
+**Note:** Read the [[Dependency Injection|dependency-injection-dependency-injection]] section before continue.
 
 **Characteristics**
 
@@ -106,7 +106,7 @@ If `mvc.New(app.Party("/assets")).Handle(new(file.Controller))`
 
   Supported types for method functions receivers: int, int64, bool and string.
 
-Optionally, response via output arguments, like we've shown at the [Dependency Injection](../dependency-injection/dependency-injection.md) chapter. E.g.
+Optionally, response via output arguments, like we've shown at the [[Dependency Injection|dependency-injection-dependency-injection]] chapter. E.g.
 
 ```go
 func(c *ExampleController) Get() string |

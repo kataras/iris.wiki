@@ -259,8 +259,9 @@ func (c *GreetController) Get(req model.Request) (model.Response, error) {
 
 The `GreetController` depends on the `GreetService`. It serves the `GET: /greet` index path through its `Get` method. The `Get` method accepts a `model.Request` which contains a single field name of `Name` which will be extracted from the `URL Query Parameter 'name'` (because it's a `GET` requst and its `url:"name"` struct field). And it will respond with a `model.Response` (JSON) or an error.
 
-{% page-ref page="../dependency-injection/inputs.md" %}
-{% page-ref page="../dependency-injection/outputs.md" %}
+Ref:
+- [[DI Inputs|dependency-injection-inputs]]
+- [[DI Outputs|dependency-injection-outputs]]
 
 ## Wrap up
 
