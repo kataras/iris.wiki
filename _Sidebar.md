@@ -36,7 +36,7 @@
 * [[Sitemap]]
 * [[Localization]]
 * [[Testing]]
-<!-- * 🚀Responses
+* 🚀Responses
   * [[Text|response-text]]
   * [[HTML|response-html]]
   * [[Markdown|response-markdown]]
@@ -61,7 +61,7 @@
   * [[Listing|file-server-listing]]
   * [[In-memory Cache|file-server-memory-cache]]
   * [[Serve files from Context|file-server-context-file-server]]
-  * [➲ Examples](https://github.com/kataras/iris/tree/master/_examples/file-server) -->
+  * [➲ Examples](https://github.com/kataras/iris/tree/master/_examples/file-server)
 * 🤓Resources
   * [[Starter Kits|Starter-kits]]
   * [[Publications]]
