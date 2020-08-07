@@ -140,7 +140,7 @@ The `DB` depends on the \`Environment.
 
 ## Service
 
-We'll need a service that will communicate with a database instance in behalf of our Controller\(s\).
+We'll need a service that will communicate with a database instance in behalf of our Controller(s).
 
 In our case we will only need a single service, the Greet Service.
 
@@ -226,11 +226,11 @@ type Response struct {
 }
 ```
 
-The server will accept a URL Query Parameter of `name` \(e.g. `/greet?name=kataras`\) and will reply back with a JSON message.
+The server will accept a URL Query Parameter of `name` (e.g. `/greet?name=kataras`) and will reply back with a JSON message.
 
 ## Controller
 
-MVC Controllers are responsible for controlling the flow of the application execution. When you make a request \(means request a page\) to MVC Application, a controller is responsible for returning the response to that request.
+MVC Controllers are responsible for controlling the flow of the application execution. When you make a request (means request a page) to MVC Application, a controller is responsible for returning the response to that request.
 
 We will only need the `GreetController` for our mini web-application. Create a file at `controller/greet_controller.go` which looks like that:
 
@@ -257,7 +257,7 @@ func (c *GreetController) Get(req model.Request) (model.Response, error) {
 }
 ```
 
-The `GreetController` depends on the `GreetService`. It serves the `GET: /greet` index path through its `Get` method. The `Get` method accepts a `model.Request` which contains a single field name of `Name` which will be extracted from the `URL Query Parameter 'name'` \(because it's a `GET` requst and its `url:"name"` struct field\). And it will respond with a `model.Response` (JSON) or an error.
+The `GreetController` depends on the `GreetService`. It serves the `GET: /greet` index path through its `Get` method. The `Get` method accepts a `model.Request` which contains a single field name of `Name` which will be extracted from the `URL Query Parameter 'name'` (because it's a `GET` requst and its `url:"name"` struct field). And it will respond with a `model.Response` (JSON) or an error.
 
 {% page-ref page="../dependency-injection/inputs.md" %}
 {% page-ref page="../dependency-injection/outputs.md" %}
@@ -376,4 +376,4 @@ $ docker-compose up
 
 Visit [http://localhost:8080?name=kataras](http://localhost:8080?name=kataras).
 
-Optionally, replace the `main.go`'s `app.Register(environment.DEV` with `environment.PROD`, restart the application and refresh. You will see that a new database \(`sqlite`\) and another service of \(`greeterWithLogging`\) will be binded to the `GreetController`. With **a single change** you achieve to completety change the result.
+Optionally, replace the `main.go`'s `app.Register(environment.DEV` with `environment.PROD`, restart the application and refresh. You will see that a new database (`sqlite`) and another service of (`greeterWithLogging`) will be binded to the `GreetController`. With **a single change** you achieve to completety change the result.

@@ -1,0 +1,6 @@
+[VS CODE]
+CTRL+H, select Use Regular Expresion
+
+Replace and keep parenthesis:
+\\\((.*?)\\\)
+($1)

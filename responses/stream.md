@@ -117,6 +117,6 @@ func handler(ctx iris.Context) {
 
 **Result**
 
-![](../.gitbook/assets/iris-stream-writer.gif)
+![](../assets/iris-stream-writer.gif)
 
 That's all. As you've noticed, the client receives messages while loading. Check the next chapter (Server-Sent Events) to see an alternative way of sending messages to the client with connection-alive and loaded page.

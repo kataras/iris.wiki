@@ -4,9 +4,9 @@ gRPC[\*](https://grpc.io/) is a modern open source high performance Remote Proce
 
 Iris and gRPC integration lives inside the [mvc](https://github.com/kataras/iris/tree/master/mvc) package.
 
-Have you ever have difficulties converting your app or parts of it from HTTP to gGRPC or did you ever wish you had decent HTTP framework support as well for your gRPC services? Now, with Iris you have the best of two worlds. Without change a bit of your existing gRPC services code, you can register them as Iris HTTP routes through a Controller \(your service struct value\).
+Have you ever have difficulties converting your app or parts of it from HTTP to gGRPC or did you ever wish you had decent HTTP framework support as well for your gRPC services? Now, with Iris you have the best of two worlds. Without change a bit of your existing gRPC services code, you can register them as Iris HTTP routes through a Controller (your service struct value).
 
-![\_assets/grpc-compatible-question.png](../.gitbook/assets/grpc-compatible-question.png)
+![\_assets/grpc-compatible-question.png](../assets/grpc-compatible-question.png)
 
 > Learn more about our conversation at: [https://github.com/kataras/iris/issues/1449\#issuecomment-623260695](https://github.com/kataras/iris/issues/1449#issuecomment-623260695)
 
@@ -69,7 +69,7 @@ func (c *Greeter) SayHello(ctx context.Context, in *pb.HelloRequest) (*pb.HelloR
 }
 ```
 
-Iris automatically binds the standard "context" `context.Context` to `iris.Context.Request().Context()` and any other structure that is not mapping to a registered dependency as a payload \(depending on the request\), e.g XML, YAML, Query, Form, JSON, Protobuf.
+Iris automatically binds the standard "context" `context.Context` to `iris.Context.Request().Context()` and any other structure that is not mapping to a registered dependency as a payload (depending on the request), e.g XML, YAML, Query, Form, JSON, Protobuf.
 
 **5.** Register your service to the gRPC server
 
@@ -90,7 +90,7 @@ pb.RegisterGreeterServer(grpcServer, myService)
 
 **6.** Register this `myService` to Iris
 
-The `mvc.New(party).Handle(ctrl, mvc.GRPC{...})` option allows to register gRPC services per-party \(without the requirement of a full wrapper\) and optionally strict access to gRPC-only clients.
+The `mvc.New(party).Handle(ctrl, mvc.GRPC{...})` option allows to register gRPC services per-party (without the requirement of a full wrapper) and optionally strict access to gRPC-only clients.
 
 Register MVC application controller for gRPC services. You can bind as many mvc gRpc services in the same Party or app, as the `ServiceName` differs.
 
@@ -115,7 +115,7 @@ rootApp.Handle(myService, mvc.GRPC{
 
 **7.** Generate TLS Keys
 
-The Iris server **should ran under TLS** \(it's a gRPC requirement\).
+The Iris server **should ran under TLS** (it's a gRPC requirement).
 
 ```bash
 $ openssl genrsa -out server.key 2048
