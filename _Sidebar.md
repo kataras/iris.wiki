@@ -62,6 +62,19 @@
   * [[In-memory Cache|file-server-memory-cache]]
   * [[Serve files from Context|file-server-context-file-server]]
   * [➲ Examples](https://github.com/kataras/iris/tree/master/_examples/file-server)
+* 💉Dependency Injection
+  * [[Documentation|dependency-injection]]
+  * [[Register Dependency from Context|dependency-injection-context-register-dependency]]
+  * [[Inputs|dependency-injection-inputs]]
+  * [[Outputs|dependency-injection-outputs]]
+  * [➲ Examples](https://github.com/kataras/iris/tree/master/_examples/dependency-injection)
+* 🦏MVC
+  * [[Introduction|mvc-introduction]]
+  * [[Quick start|mvc-quickstart]]
+  * [[Sessions|mvc-sessions]]
+  * [[Websockets|mvc-websockets]]
+  * [[gRPC|mvc-grpc]]
+  * [➲ Examples](https://github.com/kataras/iris/tree/master/_examples/mvc)
 * 🤓Resources
   * [[Starter Kits|Starter-kits]]
   * [[Publications]]

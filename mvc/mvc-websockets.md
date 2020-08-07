@@ -1,6 +1,6 @@
 # Websocket Controller
 
-Iris has a trivial way of registering websocket events via a Go structure. The websocket controller is part of the [[MVC|mvc-mvc]] features.
+Iris has a trivial way of registering websocket events via a Go structure. The websocket controller is part of the [[MVC|mvc-introduction]] features.
 
 Iris has its own `iris/mvc/Application.HandleWebsocket(v interface{}) *neffos.Struct` to register controllers in existing Iris MVC applications(offering a fully featured dependency injection container for request values and static services).
 
