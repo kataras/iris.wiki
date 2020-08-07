@@ -12,4 +12,4 @@ func handler(ctx iris.Context) {
 }
 ```
 
-You may also want to see the following methods for [[file serving |file-server/context-file-server]].
+You may also want to see the following methods for [[file serving |file-server-context-file-server]].
