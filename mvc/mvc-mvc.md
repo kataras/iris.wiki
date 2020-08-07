@@ -1,6 +1,6 @@
 # MVC
 
-![\_assets/web\_mvc\_diagram.png](../assets/web_mvc_diagram.png)
+[[_assets/web_mvc_diagram.png]]
 
 Using Iris MVC for code reuse.
 
