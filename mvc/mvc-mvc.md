@@ -1,6 +1,6 @@
 # MVC
 
-[[../_assets/web_mvc_diagram.png]]
+![_assets/web_mvc_diagram.png](https://raw.githubusercontent.com/wiki/kataras/iris/_assets//web_mvc_diagram.png)
 
 Using Iris MVC for code reuse.
 
