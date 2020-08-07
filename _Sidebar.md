@@ -37,9 +37,9 @@
 * [[Localization]]
 * [[Testing]]
 * 🚀Responses
-  * [[Text]|responses/text]
-  * [[HTML]|responses/html]
-  * [[Markdown]|responses/markdown]
+  * [[Text|responses/text]]
+  * [[HTML|responses/html]]
+  * [[Markdown|responses/markdown]]
   * [[XML]|](responses/xml.md)
   * [[YAML]|](responses/yaml.md)
   * [[Binary]|](responses/binary.md)
