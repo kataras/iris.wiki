@@ -8,7 +8,7 @@ Have you ever have difficulties converting your app or parts of it from HTTP to 
 
 ![_assets/grpc-compatible-question.png](https://raw.githubusercontent.com/wiki/kataras/iris/_assets/grpc-compatible-question.png)
 
-> Learn more about our conversation at: [https://github.com/kataras/iris/issues/1449\#issuecomment-623260695](https://github.com/kataras/iris/issues/1449#issuecomment-623260695)
+> Learn more about our conversation at: [https://github.com/kataras/iris/issues/1449/#issuecomment-623260695](https://github.com/kataras/iris/issues/1449#issuecomment-623260695)
 
 ## Step by step
 
